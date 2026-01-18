@@ -1,0 +1,23 @@
+<div class="controls">
+  <input type="number" [(ngModel)]="timeLimit" placeholder="Time (ms)" />
+  <button (click)="startGame()">Start</button>
+</div>
+
+<div class="score">
+  Player: {{ playerScore }} | Computer: {{ computerScore }}
+</div>
+
+<div class="grid">
+  <div
+    *ngFor="let cell of grid; index as i"
+    class="cell"
+    [ngClass]="cell"
+    (click)="onCellClick(i)">
+  </div>
+</div>
+
+<app-modal
+  *ngIf="gameOver"
+  [winner]="winner"
+  (restart)="resetGame()">
+</app-modal>

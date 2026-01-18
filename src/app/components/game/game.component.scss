@@ -1,0 +1,29 @@
+.controls {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  max-width: 400px;
+  margin: auto;
+}
+
+.cell {
+  aspect-ratio: 1;
+  border: 1px solid #ccc;
+  cursor: pointer;
+}
+
+.blue { background: #2196f3; }
+.yellow { background: #ffeb3b; }
+.green { background: #4caf50; }
+.red { background: #f44336; }
+
+.score {
+  text-align: center;
+  margin-bottom: 10px;
+}
